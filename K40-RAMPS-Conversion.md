@@ -49,6 +49,11 @@ Those settings will shut off power to the steppers when they're not being active
 
 To create gcode for the RAMPS, TurnkeyTyranny also has an [Inkscape plugin](https://github.com/TurnkeyTyranny/laser-gcode-exporter-inkscape-plugin).  I need to experiment a bit more with that, as one setting causes the generated code to cut mirrored about the X and Y axes from what I have on my screen.  Oops!  I've only done a few test cuts so far so I don't remember off the top of my head.
 
-I've also not done much in the way of determining cut speeds and power.  One thing, make sure to always keep an eye on your current meter, it shouldn't exceed 21-22mA, otherwise you'll burn out your laser tube very quickly.  Rather than crank up the power, try slowing your feed rate a bit.  An air assist nozzle helps a lot, I used [this one](http://www.lightobject.com/18mm-Laser-head-w-air-assisted-Ideal-for-K40-machine-P701.aspx) from [Lightobject](http://www.lightobject.com/).
+I've also not done much in the way of determining cut speeds and power.  One thing, make sure to always keep an eye on your current meter, it shouldn't exceed 21-22mA, otherwise you'll burn out your laser tube very quickly.  Rather than crank up the power, try slowing your feed rate a bit.  An air assist nozzle helps a lot, I used [this one](http://www.lightobject.com/18mm-Laser-head-w-air-assisted-Ideal-for-K40-machine-P701.aspx) from [Lightobject](http://www.lightobject.com/) along with this [air pump](http://smile.amazon.com/gp/product/B002JPM91W).
+
+The included ventilation is also pretty useless.  I grabbed a [4" dust hood](http://smile.amazon.com/gp/product/B003NE59HE) that slides perfectly into the exhaust duct slot on the back of the laser, a [4" flexible hose](http://smile.amazon.com/gp/product/B0015UGPWQ), a [4" to 6" adapter](http://smile.amazon.com/gp/product/B00B79OAOK), and a [6" inline duct fan](http://smile.amazon.com/gp/product/B005KMTYFK).  Right now I just stick the fan outside the garage door when the laser is running but I plan to run ductwork up to a hood on the roof, and maybe put in an inline fume filter too.
 
 And because everyone likes pictures, here are some I took of my setup on [Flickr](https://www.flickr.com/photos/explodinglemur/albums/72157655543345284).
+
+And a video
+[![First test cut](http://img.youtube.com/vi/a9KxBI_gJUk/0.jpg)](http://www.youtube.com/watch?v=a9KxBI_gJUk)
