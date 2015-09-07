@@ -38,7 +38,32 @@ Controller | DOF | GPS option? | Sonar option? | Software | Processor | Price ra
 [AeroQuad32](http://www.aeroquadstore.com/AeroQuad_32_Flight_Control_Board_Version_2_p/aq32-001.htm)|10|?|Yes|[Aeroquad](http://aeroquad.com/showwiki.php?title=AeroQuad-Software) (open source)|ARM Cortex-M4 168MHz|$150
 [ArduPilot Mega](http://copter.ardupilot.com/wiki/common-apm25-and-26-overview/)|10|Yes (RTL/position hold/loiter/waypoint)|Yes|[ArduCopter](http://copter.ardupilot.com/wiki/introduction/)|ATMega328|[$40](http://www.readytoflyquads.com/readytoflyer-2-8)
 [PIXHawk](http://copter.ardupilot.com/wiki/common-pixhawk-overview/)|10|Yes (RTL/position hold/loiter/waypoint)|Yes|[ArduCopter](http://copter.ardupilot.com/wiki/introduction/)|ARM Cortex-M4 168MHz|[$100](http://www.readytoflyquads.com/rtfhawk-2-4)
-[CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/)|6|Yes (with 3rd-party software)|Yes (with 3rd-party software)|[OpenPilot](http://www.openpilot.org/products/openpilot-coptercontrol-platform/), [Cleanflight](http://cleanflight.com/)|ARM Cortex-M3 72MHz|[$25](http://www.getfpv.com/openpilot-cc3d-flight-controller-straight-pins.html)
+[CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/)|6|Yes (with Cleanflight)|Yes (with Cleanflight)|[OpenPilot](http://www.openpilot.org/products/openpilot-coptercontrol-platform/), [Cleanflight](http://cleanflight.com/)|ARM Cortex-M3 72MHz|[$25](http://www.getfpv.com/openpilot-cc3d-flight-controller-straight-pins.html), [$25](http://www.readymaderc.com/store/index.php?main_page=product_info&cPath=76_156&products_id=4146)
+[Acro Naze32](https://code.google.com/p/afrodevices/wiki/AfroFlight32)|6|Yes (with Cleanflight)|Yes (with Cleanflight)|[Baseflight](https://github.com/multiwii/baseflight), [Cleanflight](http://cleanflight.com/)|ARM Cortex-M3 72MHz|[$24](http://www.readymaderc.com/store/index.php?main_page=product_info&cPath=76_156&products_id=3066), [$25](http://www.getfpv.com/acro-naze32-flight-controller-straight-right-angle.html), [$25](http://www.multirotorsuperstore.com/controllers/controllers-by-mfg/abusemark/acro-naze-32.html)
+[Full Naze32](https://code.google.com/p/afrodevices/wiki/AfroFlight32)|10|Yes (with Cleanflight)|Yes (with Cleanflight)|[Baseflight](https://github.com/multiwii/baseflight), [Cleanflight](http://cleanflight.com/)|ARM Cortex-M3 72MHz|[$50](http://www.multirotorsuperstore.com/controllers/controllers-by-mfg/abusemark/naze-32.html), [$53](http://www.getfpv.com/flight-controllers/full-naze32-flight-controller-straight-right-angle.html), [$53](http://www.readymaderc.com/store/index.php?main_page=product_info&cPath=76_156&products_id=3246)
 
+Frames
+======
+
+Propulsion
+==========
+
+Motors
+------
+
+Propellers
+----------
+
+ESCs
+----
+
+Power
+=====
+
+Batteries
+---------
+
+Charging
+--------
 
 A note on Hobbyking: most of their gear ships from China and can take a while to arrive, and their stock levels are pretty unpredictable.  Given the huge explosion of US domestic sources for equipment, I tend to avoid HK these days.
