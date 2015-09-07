@@ -37,11 +37,13 @@ Y endstop signal - EStY
 For all the connections other than +24V/gnd to the power supply, I used male-to-female header jumper wires.  The female ends slip over the pins on the RAMPS just fine, and the male ends make a nice positive connection in the screw terminals on the power supply.  RAMPS to Middleman were female-female jumpers, and I soldered male pins onto the Middleman board.  I only populated the stepper, estop, and 5Vin/GND pins.
 
 Software!  The [Turnkey K40 Laser Arduino + Ramps Firmware](https://github.com/TurnkeyTyranny/buildlog-lasercutter-marlin) with these values changed in configuration.h:
-`#define DISABLE_X true`
-`#define DISABLE_Y true`
-`#define Y_HOME_DIR 1`
-`#define X_MAX_POS 330`
-`#define MANUAL_Y_HOME_POS 230`
+```
+#define DISABLE_X true
+#define DISABLE_Y true
+#define Y_HOME_DIR 1
+#define X_MAX_POS 330
+#define MANUAL_Y_HOME_POS 230
+```
 
 Those settings will shut off power to the steppers when they're not being actively driven (so you can push them out of the way, be sure to re-home after!), defines the Y axis homing switch to be at the max position rather than the minimum, drops the X axis size a little bit (the default caused the head to crash in mine), and defines the Y home position to be at the Y axis max travel.
 
