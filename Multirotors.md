@@ -35,5 +35,10 @@ Now, on to the controllers themselves.  This list is limited in scope because th
 
 Controller | DOF | GPS option? | Sonar option? | Software | Processor | Price range
 ---------- | --- | ----------- | ------------- | -------- | --------- | -----------
+[AeroQuad32](http://www.aeroquadstore.com/AeroQuad_32_Flight_Control_Board_Version_2_p/aq32-001.htm)|10|?|Yes|[Aeroquad](http://aeroquad.com/showwiki.php?title=AeroQuad-Software) (open source)|ARM Cortex-M4 168MHz|$150
+[ArduPilot Mega](http://copter.ardupilot.com/wiki/common-apm25-and-26-overview/)|10|Yes (RTL/position hold/loiter/waypoint)|Yes|[ArduCopter](http://copter.ardupilot.com/wiki/introduction/)|ATMega328|[$40](http://www.readytoflyquads.com/readytoflyer-2-8)
+[PIXHawk](http://copter.ardupilot.com/wiki/common-pixhawk-overview/)|10|Yes (RTL/position hold/loiter/waypoint)|Yes|[ArduCopter](http://copter.ardupilot.com/wiki/introduction/)|ARM Cortex-M4 168MHz|[$100](http://www.readytoflyquads.com/rtfhawk-2-4)
+[CC3D](http://www.openpilot.org/products/openpilot-coptercontrol-platform/)|6|Yes (with 3rd-party software)|Yes (with 3rd-party software)|[OpenPilot](http://www.openpilot.org/products/openpilot-coptercontrol-platform/), [Cleanflight](http://cleanflight.com/)|ARM Cortex-M3 72MHz|[$25](http://www.getfpv.com/openpilot-cc3d-flight-controller-straight-pins.html)
+
 
 A note on Hobbyking: most of their gear ships from China and can take a while to arrive, and their stock levels are pretty unpredictable.  Given the huge explosion of US domestic sources for equipment, I tend to avoid HK these days.
