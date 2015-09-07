@@ -11,28 +11,28 @@ Interconnects!
 ![Wiring diagram](http://4.bp.blogspot.com/-84-8KpcR0vY/U-UAoggAaII/AAAAAAAAEp4/aYj0-6NZ8HY/s1600/CO2LaserRampsHookup.jpg)
 ![RAMPS pinout](http://reprap.org/mediawiki/images/c/ca/Arduinomega1-4connectors.png)
 
-So, a list of what you need to connect:
-+24V from power supply to the 5A input on the RAMPS (bottom left corner)
-Ground from power supply to the 5A input on the RAMPS (bottom left corner)
-+5V from power supply to the +V pin on the I2C pin row (top, near the right edge)
-Laser PWM from the power supply to servo D5 on the RAMPS (bottom edge, near left)
-Laser fire from the power supply to servo D6 on the RAMPS (bottom edge, near left)
+So, a list of what you need to connect:  
++24V from power supply to the 5A input on the RAMPS (bottom left corner)  
+Ground from power supply to the 5A input on the RAMPS (bottom left corner)  
++5V from power supply to the +V pin on the I2C pin row (top, near the right edge)  
+Laser PWM from the power supply to servo D5 on the RAMPS (bottom edge, near left)  
+Laser fire from the power supply to servo D6 on the RAMPS (bottom edge, near left)  
 
-RAMPS to Y-axis stepper:
-Y2B - White
-Y2A - Yellow
-Y1A - Blue
-Y1B - Red
+RAMPS to Y-axis stepper:  
+Y2B - White  
+Y2A - Yellow  
+Y1A - Blue  
+Y1B - Red  
 
-RAMPS to middleman board:
-X2B - XA
-X2A - XA+
-X1A - XB
-X1B - XB+
-X endstop +V - 5Vin
-X endstop gnd - GND
-X endstop signal - EStX
-Y endstop signal - EStY
+RAMPS to middleman board:  
+X2B - XA  
+X2A - XA+  
+X1A - XB  
+X1B - XB+  
+X endstop +V - 5Vin  
+X endstop gnd - GND  
+X endstop signal - EStX  
+Y endstop signal - EStY  
 
 For all the connections other than +24V/gnd to the power supply, I used male-to-female header jumper wires.  The female ends slip over the pins on the RAMPS just fine, and the male ends make a nice positive connection in the screw terminals on the power supply.  RAMPS to Middleman were female-female jumpers, and I soldered male pins onto the Middleman board.  I only populated the stepper, estop, and 5Vin/GND pins.
 
