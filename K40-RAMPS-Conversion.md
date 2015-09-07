@@ -55,5 +55,5 @@ The included ventilation is also pretty useless.  I grabbed a [4" dust hood](htt
 
 And because everyone likes pictures, here are some I took of my setup on [Flickr](https://www.flickr.com/photos/explodinglemur/albums/72157655543345284).
 
-And a video
+And a video  
 [![First test cut](http://img.youtube.com/vi/a9KxBI_gJUk/0.jpg)](http://www.youtube.com/watch?v=a9KxBI_gJUk)
