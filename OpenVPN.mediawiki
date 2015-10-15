@@ -1,5 +1,6 @@
 =Configs=
 Just the config files to copy
+
 ==OpenVPN Server==
 <pre>
 port 1194
@@ -137,6 +138,12 @@ nsCertType = sslCA
 </pre>
 
 =CA and Certificate Setup=
+'''Make sure you set proper permissions on all private keys!'''</br>
+
+Set up tls-auth key:
+<pre>
+openvpn --genkey --secret /etc/ssl/private/tlsauth.key
+</pre>
 
 Set up CA:
 <pre>
