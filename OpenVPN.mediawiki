@@ -1,85 +1,5 @@
-=OpenVPN Server Config=
-*Set the port to listen on
-**port 1194
-*Set the protocol to use (TCP or UDP)
-**proto udp
-*tun or tap device to use (tun for routing, tap for bridging)
-**dev tun0
-*CA certificate
-**ca /etc/ssl/myca/SERVER_CA.crt
-*Server certificate
-**cert /etc/ssl/mycerts/SERVER.crt
-*Server key
-**key /etc/ssl/private/SERVER.key
-*Diffie-Hellman parameters
-**dh /etc/ssl/dh2048.pem
-*Shared TLS authentication key (0/1 for directionality, usually 0 is the server side and 1 is the client side)
-**tls-auth /etc/ssl/private/tlsauth.key 0
-*CRL to check against for client certs
-**crl-verify /etc/ssl/crl/crl.pem
-*Subnet to use for tunnel device (server will automatically set itself as the first IP in the subnet)
-**server 10.255.255.0 255.255.255.0
-*Client IP persistence file
-**ifconfig-pool-persist ipp.txt
-*Keepalive settings: keepalive x y where it pings every X seconds and drops if it hasn't received a reply in Y seconds
-**keepalive 10 120
-*Crypto cipher
-**cipher AES-256-CBC
-*Authentication hash
-**auth SHA384
-*Ciphers for TLS connection (tunnel setup)
-**tls-cipher TLS-DHE-RSA-WITH-AES-256-CBC-SHA:TLS-DHE-RSA-WITH-AES-128-CBC-SHA
-*Persist options try to keep resources in memory rather than reload from disk, due to privilege downgrade after startup
-**persist-key
-**persist-tun
-*Set level of external scripts that can run.  1 only runs built-in executables (ifconfig, ip route)
-**script-security 1
-*Logging options
-**status /var/log/openvpn-status.log
-**log-append  /var/log/openvpn.log
-**verb 3
-*Privilege downgrade
-**user nobody
-**group nogroup
-*Set options for clients.  redirect-gateway def1 ensures all traffic traverses the tunnel, dhcp-option overrides client's local ISP DNS settings.
-**push "redirect-gateway def1"
-**push "dhcp-option DNS 10.255.255.1"
-
-=OpenVPN Client Config=
-*Set to client mode
-**client
-*Tunnel device for routed mode
-**dev tun
-*Protocol (tcp or udp)
-**proto udp
-*Remote host and port
-**remote HOSTNAME 1194
-*Don't give up trying to resolve the remote host
-**resolv-retry infinite
-*Dynamic source port
-**nobind
-*Persist options try to keep resources in memory rather than reload from disk, due to privilege downgrade after startup
-**persist-key
-**persist-tun
-*Make sure the remote host's cert is signed as a server certificate
-**remote-cert-tls server
-*Client certificate and key files
-**cert CLIENT.crt
-**key CLIENT.key
-*CA certificate
-**ca SERVER_CA.crt
-*Shared TLS authentication key (0/1 for directionality, usually 0 is the server side and 1 is the client side)
-**tls-auth /etc/ssl/private/tlsauth.key 1
-*Crypto cipher
-**cipher AES-256-CBC
-*Authentication hash
-**auth SHA384
-*Ciphers for TLS connection (tunnel setup)
-**tls-cipher TLS-DHE-RSA-WITH-AES-256-CBC-SHA:TLS-DHE-RSA-WITH-AES-128-CBC-SHA
-
-=CA and Certificate Setup=
-
 =Configs=
+Just the config files to copy
 ==OpenVPN Server==
 <pre>
 port 1194
@@ -130,3 +50,84 @@ tls-cipher TLS-DHE-RSA-WITH-AES-256-CBC-SHA:TLS-DHE-RSA-WITH-AES-128-CBC-SHA
 </pre>
 
 ==OpenSSL config==
+
+=CA and Certificate Setup=
+
+=OpenVPN Server Config Annotations=
+*Set the port to listen on
+**port 1194
+*Set the protocol to use (TCP or UDP)
+**proto udp
+*tun or tap device to use (tun for routing, tap for bridging)
+**dev tun0
+*CA certificate
+**ca /etc/ssl/myca/SERVER_CA.crt
+*Server certificate
+**cert /etc/ssl/mycerts/SERVER.crt
+*Server key
+**key /etc/ssl/private/SERVER.key
+*Diffie-Hellman parameters
+**dh /etc/ssl/dh2048.pem
+*Shared TLS authentication key (0/1 for directionality, usually 0 is the server side and 1 is the client side)
+**tls-auth /etc/ssl/private/tlsauth.key 0
+*CRL to check against for client certs
+**crl-verify /etc/ssl/crl/crl.pem
+*Subnet to use for tunnel device (server will automatically set itself as the first IP in the subnet)
+**server 10.255.255.0 255.255.255.0
+*Client IP persistence file
+**ifconfig-pool-persist ipp.txt
+*Keepalive settings: keepalive x y where it pings every X seconds and drops if it hasn't received a reply in Y seconds
+**keepalive 10 120
+*Crypto cipher
+**cipher AES-256-CBC
+*Authentication hash
+**auth SHA384
+*Ciphers for TLS connection (tunnel setup)
+**tls-cipher TLS-DHE-RSA-WITH-AES-256-CBC-SHA:TLS-DHE-RSA-WITH-AES-128-CBC-SHA
+*Persist options try to keep resources in memory rather than reload from disk, due to privilege downgrade after startup
+**persist-key
+**persist-tun
+*Set level of external scripts that can run.  1 only runs built-in executables (ifconfig, ip route)
+**script-security 1
+*Logging options
+**status /var/log/openvpn-status.log
+**log-append  /var/log/openvpn.log
+**verb 3
+*Privilege downgrade
+**user nobody
+**group nogroup
+*Set options for clients.  redirect-gateway def1 ensures all traffic traverses the tunnel, dhcp-option overrides client's local ISP DNS settings.
+**push "redirect-gateway def1"
+**push "dhcp-option DNS 10.255.255.1"
+
+=OpenVPN Client Config Annotations=
+*Set to client mode
+**client
+*Tunnel device for routed mode
+**dev tun
+*Protocol (tcp or udp)
+**proto udp
+*Remote host and port
+**remote HOSTNAME 1194
+*Don't give up trying to resolve the remote host
+**resolv-retry infinite
+*Dynamic source port
+**nobind
+*Persist options try to keep resources in memory rather than reload from disk, due to privilege downgrade after startup
+**persist-key
+**persist-tun
+*Make sure the remote host's cert is signed as a server certificate
+**remote-cert-tls server
+*Client certificate and key files
+**cert CLIENT.crt
+**key CLIENT.key
+*CA certificate
+**ca SERVER_CA.crt
+*Shared TLS authentication key (0/1 for directionality, usually 0 is the server side and 1 is the client side)
+**tls-auth /etc/ssl/private/tlsauth.key 1
+*Crypto cipher
+**cipher AES-256-CBC
+*Authentication hash
+**auth SHA384
+*Ciphers for TLS connection (tunnel setup)
+**tls-cipher TLS-DHE-RSA-WITH-AES-256-CBC-SHA:TLS-DHE-RSA-WITH-AES-128-CBC-SHA
