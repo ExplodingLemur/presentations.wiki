@@ -1,0 +1,68 @@
+I had to cobble this together from several places in order to get my Pi2 running Jessie syncing the RTC on boot.<br>
+http://afterthoughtsoftware.com/products/rasclock<br>
+https://www.raspberrypi.org/forums/viewtopic.php?f=44&t=99141<br>
+https://www.raspberrypi.org/forums/viewtopic.php?f=44&t=98318<br>
+https://www.raspberrypi.org/forums/viewtopic.php?p=692662#p692662<br>
+
+
+/etc/systemd/system/hwclock-start.service:
+<pre>
+[Unit]
+Description=Set time from RTC on startup
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/sbin/hwclock -s
+TimeoutSec=0
+
+[Install]
+WantedBy=multi-user.target
+</pre>
+
+/etc/systemd/system/hwclock-stop.service:
+<pre>
+[Unit]
+Description=Synchronise Hardware Clock to System Clock
+DefaultDependencies=no
+Before=shutdown.target
+
+[Service]
+Type=oneshot
+ExecStart=/sbin/hwclock --systohc
+
+[Install]
+WantedBy=reboot.target halt.target poweroff.target
+</pre>
+
+<code>systemctl enable hwclock-start hwclock-stop</code>
+
+/boot/config.txt, add:
+<pre>
+dtparam=i2c_arm=on
+dtoverlay=i2c-rtc,ds3231
+</pre>
+
+/lib/udev/hwclock-set, make sure you only have calls to <code>hwclock --hctosys</code>, remove any lines with <code>hwclock --systz</code>
+
+/etc/modules:
+<pre>
+i2c-bcm2708 
+i2c-dev
+</pre>
+
+The above modules should NOT be listed in /etc/modprobe.d/raspi-blacklist.conf, if they are then delete them or comment them out of that file.
+
+Now to do the initial setting of the RTC:
+<pre>
+echo "ds3231 0x68" > /sys/bus/i2c/devices/i2c-1/new_device
+hwclock --systohc
+</pre>
+
+Remove the fake-hwclock package and delete the adjtime file to keep it from messing us up on next boot:
+<pre>
+aptitude purge fake-hwclock
+rm /etc/adjtime
+</pre>
+
+Reboot, and it should come up with the correct time right away.
