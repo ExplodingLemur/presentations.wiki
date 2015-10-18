@@ -1,4 +1,4 @@
-I had to cobble this together from several places in order to get my Pi2 running Jessie syncing the RTC on boot.<br>
+I had to cobble this together from several places in order to get my Raspberry Pi 2 running Jessie syncing the RTC on boot.<br>
 http://afterthoughtsoftware.com/products/rasclock<br>
 https://www.raspberrypi.org/forums/viewtopic.php?f=44&t=99141<br>
 https://www.raspberrypi.org/forums/viewtopic.php?f=44&t=98318<br>
