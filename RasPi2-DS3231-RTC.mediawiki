@@ -4,6 +4,7 @@ https://www.raspberrypi.org/forums/viewtopic.php?f=44&t=99141<br>
 https://www.raspberrypi.org/forums/viewtopic.php?f=44&t=98318<br>
 https://www.raspberrypi.org/forums/viewtopic.php?p=692662#p692662<br>
 
+When wiring it up, you want to connect the RTC's Vcc line to pin 1 of the GPIO header, SDA to pin 3, SCL to pin 5, and Ground to pin 9.  See here for the GPIO header pinout: http://elinux.org/RPi_Low-level_peripherals#Model_A.2B.2C_B.2B_and_B2
 
 /etc/systemd/system/hwclock-start.service:
 <pre>
