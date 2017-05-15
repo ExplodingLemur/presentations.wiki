@@ -18,8 +18,8 @@ So, a list of what you need to connect:
 +24V from power supply to the 5A input on the RAMPS (bottom left corner)  
 Ground from power supply to the 5A input on the RAMPS (bottom left corner)  
 +5V from power supply to the +V pin on the I2C pin row (top, near the right edge)  
-Laser PWM from the power supply to servo D5 on the RAMPS (bottom edge, near left)  
-Laser fire from the power supply to servo D6 on the RAMPS (bottom edge, near left)  
+Laser fire from the power supply to servo D5 on the RAMPS (bottom edge, near left)  
+Laser PWM from the power supply to servo D6 on the RAMPS (bottom edge, near left)  
 
 RAMPS to Y-axis stepper:  
 Y2B - White  
